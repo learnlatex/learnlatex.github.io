@@ -74,7 +74,7 @@ toc-description: "Επιλογή γραμματοσειρών και κωδικ�
 \documentclass{article}
 \usepackage{fontspec}
 \setmainfont{texgyretermes-regular.otf}
-\newfontfamily\cjkfont{FandolSong-Regular.otf}
+\newfontfamily\cjkfont{LXGWNeoZhiSong.ttf}
 \begin{document}
 
 ABC → αβγ → {\cjkfont 你好}

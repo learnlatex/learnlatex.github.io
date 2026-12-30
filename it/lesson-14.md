@@ -139,7 +139,7 @@ alcuni ideogrammi CJK:
 
 \usepackage{fontspec}
 \setmainfont{texgyretermes-regular.otf}
-\newfontfamily\cjkfont{FandolSong-Regular.otf}
+\newfontfamily\cjkfont{LXGWNeoZhiSong.ttf}
 
 \begin{document}
 
