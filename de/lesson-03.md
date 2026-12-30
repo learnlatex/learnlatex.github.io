@@ -39,7 +39,7 @@ Dies ist ein erstes Dokument.
 ```
 
 Man beachte die Zeile, in der `\usepackage[german]{babel}` genutzt wird. Diese
-ist erforderlich, um LaTeX für die deutsche Sprache anzupassen. Siehe hierzu die
+ist erforderlich, um LaTeX für die deutsche Sprache anzupassen. Siehe hierzu
 [eine spätere Lektion](more-06) oder die [speziell fürs Deutsche geschriebene
 Lektion](language-01).
 
