@@ -69,7 +69,7 @@ Hier is een voorbeeld dat enkele Latijnse en Griekse letters toont, alsook enkel
 \documentclass{article}
 \usepackage{fontspec}
 \setmainfont{texgyretermes-regular.otf}
-\newfontfamily\cjkfont{FandolSong-Regular.otf}
+\newfontfamily\cjkfont{LXGWNeoZhiSong.ttf}
 \begin{document}
 
 ABC → αβγ → {\cjkfont 你好}
